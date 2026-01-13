@@ -1,19 +1,20 @@
-# Crime Rate Analysis using MySQL and Tableau
+# Crime Rate Analysis Dashboard – India
 
-## Dataset
-NCRB India Crime Data (Kaggle)
+## Overview
+An interactive Tableau dashboard analyzing crime trends across Indian states using NCRB data.
 
 ## Tools Used
-- MySQL
-- SQL
+- MySQL (Data Cleaning & Aggregation)
+- Tableau Public (Visualization)
 - VS Code
-- Tableau
+- GitHub
 
-## Analysis Performed
-- Year-wise crime trend analysis
-- State-wise crime comparison
-- Crime type distribution using UNION
-- Year-over-year analysis using window functions
+## Key Insights
+- Crime trend over years shows a gradual increase post-2007
+- Uttar Pradesh and Maharashtra have the highest total crimes
+- Theft significantly outweighs murder across years
+- Tree map and geographic map highlight state-wise crime intensity
 
-## Files
-- sql/analysis.sql : Contains all SQL queries used for analysis
+## Dashboard Link
+👉 <PASTE TABLEAU PUBLIC LINK HERE>
+https://public.tableau.com/app/profile/sai.keerthi.rudraraju/viz/CrimeRateAnalysisDashboardIndia/Dashboard1?publish=yes
